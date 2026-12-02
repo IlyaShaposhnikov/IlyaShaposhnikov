@@ -2,7 +2,7 @@
 
 # 👋 Привет, я Илья Шапошников
 
-**ML/NLP/LLM-инженер**: создаю готовые к промышленной эксплуатации системы машинного обучения и интеллектуальные приложения для работы с языком. Сочетаю **лингвистическое образование** с сильной инженерной базой, чтобы ML-решения не оставались в исследовательских Jupyter-ноутбуках, а доходили до продакшена.
+**ML/NLP/LLM-инженер**: создаю готовые к промышленной эксплуатации системы машинного обучения и интеллектуальные приложения для работы с языком. Сочетаю **лингвистическую подготовку** с сильной инженерной базой, чтобы ML-решения не оставались в исследовательских Jupyter-ноутбуках, а доходили до продакшена.
 
 **Моя специализация** — **надежные ML-пайплайны полного цикла**: от предобработки текста и обучения моделей до строгой оценки качества, объяснимости (SHAP), контейнеризации, CI/CD и деплоя. Ниже — проекты, которые я спроектировал и реализовал: **RAG-система по типологическим базам данных** с проверкой ссылок кодом и оценкой на отложенном наборе; **система триажа GitHub issues**, где сравниваются дообученный трансформер, эмбеддинги и TF-IDF, а дубликаты ищутся векторным поиском; сравнительное исследование **тематического моделирования** (LDA/NMF/LSA) на 20 тыс. аннотаций arXiv; сквозной **пайплайн анализа тональности** со сравнением TF-IDF и sentence-эмбеддингов, логистической регрессии и MLP на PyTorch; аналитический бот на локальной LLM и мультиязычный **экстрактивный суммаризатор**. У пяти из них есть **онлайн-демо**.
 
@@ -24,7 +24,7 @@
 | **NLP-приложение** | [🌍 Polyglot Extractive Summarizer](README.full.ru.md#-polyglot-extractive-summarizer-nlp-textrank-streamlit) | sumy (TextRank), NLTK, Streamlit, wikipedia-api | Мультиязычный (5 языков) экстрактивный суммаризатор статей Википедии и локальных файлов с гибкой настройкой длины, веб-интерфейсом на Streamlit с демо и CLI. |
 | **Backend и API** | [💰 Wallet REST API](README.full.ru.md#-wallet-rest-api-fastapi-postgresql) | FastAPI, PostgreSQL, Docker, async | Асинхронный API для финансовых операций с гарантией консистентности данных при конкурентных запросах (транзакции, строковые блокировки). *Бэкенд-основа для обслуживания ML-моделей под конкурентной нагрузкой.* |
 
-▶️ **Демо:** [🔤 GlottoLens](https://glotto-lens.streamlit.app/) · [🧭 TriageLens](https://triage-lens.streamlit.app/) · [🔎 TopicLens](https://topic-lens.streamlit.app/) · [✈️ Airline Sentiment Analysis](https://airline-sentiment-lab.streamlit.app/) · [🌍 Polyglot Extractive Summarizer](https://polyglot-extractive-summarizer.streamlit.app/)
+▶️ **Онлайн-демо:** [🔤 GlottoLens](https://glotto-lens.streamlit.app/) · [🧭 TriageLens](https://triage-lens.streamlit.app/) · [🔎 TopicLens](https://topic-lens.streamlit.app/) · [✈️ Airline Sentiment Analysis](https://airline-sentiment-lab.streamlit.app/) · [🌍 Polyglot Extractive Summarizer](https://polyglot-extractive-summarizer.streamlit.app/)
 
 📚 **[Полный список проектов](README.full.ru.md)** — все проекты с подробными описаниями
 
